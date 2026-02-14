@@ -1,0 +1,63 @@
+course_id,title,category,level,description,prix,note_moyenne,nombre_inscrits,created_at
+1,Python Débutant,Développement,Débutant,Cours complet sur Python Débutant - Apprenez les concepts clés et les pratiques essentielles,50,4.16,7289,2025-12-21 21:38:55
+2,JavaScript Débutant,Développement,Débutant,Cours complet sur JavaScript Débutant - Apprenez les concepts clés et les pratiques essentielles,146,3.79,6113,2025-06-21 21:38:55
+3,React.js,Développement,Avancé,Cours complet sur React.js - Apprenez les concepts clés et les pratiques essentielles,113,4.04,7021,2025-05-22 21:38:55
+4,Vue.js Intermédiaire,Développement,Intermédiaire,Cours complet sur Vue.js Intermédiaire - Apprenez les concepts clés et les pratiques essentielles,139,3.63,6580,2025-05-31 21:38:55
+5,Node.js Avancé,Développement,Avancé,Cours complet sur Node.js Avancé - Apprenez les concepts clés et les pratiques essentielles,36,3.55,4185,2025-07-09 21:38:55
+6,Web Development,Développement,Avancé,Cours complet sur Web Development - Apprenez les concepts clés et les pratiques essentielles,138,3.07,662,2025-08-22 21:38:55
+7,HTML5 & CSS3,Développement,Avancé,Cours complet sur HTML5 & CSS3 - Apprenez les concepts clés et les pratiques essentielles,116,3.63,7183,2025-06-13 21:38:55
+8,TypeScript,Développement,Avancé,Cours complet sur TypeScript - Apprenez les concepts clés et les pratiques essentielles,28,4.76,7233,2025-10-08 21:38:55
+9,Git & GitHub,Développement,Avancé,Cours complet sur Git & GitHub - Apprenez les concepts clés et les pratiques essentielles,72,3.97,5158,2026-01-24 21:38:55
+10,Docker Débutant,Développement,Débutant,Cours complet sur Docker Débutant - Apprenez les concepts clés et les pratiques essentielles,167,4.27,1333,2025-11-04 21:38:55
+11,Kubernetes Avancé,Développement,Avancé,Cours complet sur Kubernetes Avancé - Apprenez les concepts clés et les pratiques essentielles,68,3.32,8054,2026-01-20 21:38:55
+12,Machine Learning 101,Data,Débutant,Cours complet sur Machine Learning 101 - Apprenez les concepts clés et les pratiques essentielles,140,4.05,3914,2025-09-13 21:38:55
+13,Data Science,Data,Avancé,Cours complet sur Data Science - Apprenez les concepts clés et les pratiques essentielles,135,3.76,276,2025-08-09 21:38:55
+14,Big Data,Data,Avancé,Cours complet sur Big Data - Apprenez les concepts clés et les pratiques essentielles,18,4.64,695,2025-07-18 21:38:55
+15,TensorFlow Débutant,Data,Débutant,Cours complet sur TensorFlow Débutant - Apprenez les concepts clés et les pratiques essentielles,69,3.63,5619,2025-02-15 21:38:55
+16,PyTorch Avancé,Data,Avancé,Cours complet sur PyTorch Avancé - Apprenez les concepts clés et les pratiques essentielles,117,3.63,9396,2025-11-30 21:38:55
+17,SQL Débutant,Data,Débutant,Cours complet sur SQL Débutant - Apprenez les concepts clés et les pratiques essentielles,39,3.35,3398,2025-09-11 21:38:55
+18,NoSQL,Data,Avancé,Cours complet sur NoSQL - Apprenez les concepts clés et les pratiques essentielles,199,4.44,9940,2025-08-18 21:38:55
+19,Data Visualization,Data,Avancé,Cours complet sur Data Visualization - Apprenez les concepts clés et les pratiques essentielles,43,3.7,5483,2025-12-01 21:38:55
+20,Statistics,Data,Avancé,Cours complet sur Statistics - Apprenez les concepts clés et les pratiques essentielles,194,3.87,9137,2025-09-17 21:38:55
+21,Anglais A1,Langues,Débutant,Cours complet sur Anglais A1 - Apprenez les concepts clés et les pratiques essentielles,26,4.68,1724,2025-03-01 21:38:55
+22,Anglais B1,Langues,Intermédiaire,Cours complet sur Anglais B1 - Apprenez les concepts clés et les pratiques essentielles,24,3.51,8965,2025-05-18 21:38:55
+23,Anglais B2,Langues,Intermédiaire,Cours complet sur Anglais B2 - Apprenez les concepts clés et les pratiques essentielles,171,3.65,9177,2025-06-11 21:38:55
+24,Espagnol Débutant,Langues,Débutant,Cours complet sur Espagnol Débutant - Apprenez les concepts clés et les pratiques essentielles,165,4.36,6394,2025-09-19 21:38:55
+25,Français Intermédiaire,Langues,Intermédiaire,Cours complet sur Français Intermédiaire - Apprenez les concepts clés et les pratiques essentielles,133,4.98,3880,2025-03-08 21:38:55
+26,Allemand Débutant,Langues,Débutant,Cours complet sur Allemand Débutant - Apprenez les concepts clés et les pratiques essentielles,137,4.29,6709,2025-04-17 21:38:55
+27,Arabe MSA,Langues,Avancé,Cours complet sur Arabe MSA - Apprenez les concepts clés et les pratiques essentielles,47,3.72,4678,2025-07-02 21:38:55
+28,Mandarin Débutant,Langues,Débutant,Cours complet sur Mandarin Débutant - Apprenez les concepts clés et les pratiques essentielles,66,3.61,8229,2025-09-25 21:38:55
+29,Chimie Organique,Science,Avancé,Cours complet sur Chimie Organique - Apprenez les concepts clés et les pratiques essentielles,154,4.53,1837,2025-03-18 21:38:55
+30,Biologie Moléculaire,Science,Avancé,Cours complet sur Biologie Moléculaire - Apprenez les concepts clés et les pratiques essentielles,124,4.81,7468,2025-07-10 21:38:55
+31,Physique Quantique,Science,Avancé,Cours complet sur Physique Quantique - Apprenez les concepts clés et les pratiques essentielles,160,3.34,1427,2025-12-30 21:38:55
+32,Mathématiques Algèbre,Science,Avancé,Cours complet sur Mathématiques Algèbre - Apprenez les concepts clés et les pratiques essentielles,47,3.45,4646,2025-03-23 21:38:55
+33,Calcul Intégral,Science,Avancé,Cours complet sur Calcul Intégral - Apprenez les concepts clés et les pratiques essentielles,199,3.76,5711,2025-03-17 21:38:55
+34,Statistiques,Science,Avancé,Cours complet sur Statistiques - Apprenez les concepts clés et les pratiques essentielles,93,3.04,473,2025-03-07 21:38:55
+35,Géologie,Science,Avancé,Cours complet sur Géologie - Apprenez les concepts clés et les pratiques essentielles,23,4.84,1800,2025-09-17 21:38:55
+36,Astronomie,Science,Avancé,Cours complet sur Astronomie - Apprenez les concepts clés et les pratiques essentielles,185,4.42,7839,2025-05-15 21:38:55
+37,Écologie,Science,Avancé,Cours complet sur Écologie - Apprenez les concepts clés et les pratiques essentielles,37,3.04,7280,2025-12-03 21:38:55
+38,Marketing Digital,Business,Avancé,Cours complet sur Marketing Digital - Apprenez les concepts clés et les pratiques essentielles,133,4.66,1581,2025-05-15 21:38:55
+39,Gestion de Projet,Business,Avancé,Cours complet sur Gestion de Projet - Apprenez les concepts clés et les pratiques essentielles,184,3.9,9385,2025-04-03 21:38:55
+40,Finance Personnelle,Business,Avancé,Cours complet sur Finance Personnelle - Apprenez les concepts clés et les pratiques essentielles,173,3.19,335,2025-05-25 21:38:55
+41,Entrepreneuriat,Business,Avancé,Cours complet sur Entrepreneuriat - Apprenez les concepts clés et les pratiques essentielles,73,4.13,1812,2025-03-17 21:38:55
+42,Leadership,Business,Avancé,Cours complet sur Leadership - Apprenez les concepts clés et les pratiques essentielles,50,3.1,8309,2025-05-26 21:38:55
+43,Vente,Business,Avancé,Cours complet sur Vente - Apprenez les concepts clés et les pratiques essentielles,11,4.34,7839,2025-11-20 21:38:55
+44,RH,Business,Avancé,Cours complet sur RH - Apprenez les concepts clés et les pratiques essentielles,178,4.98,5424,2025-08-15 21:38:55
+45,Stratégie,Business,Avancé,Cours complet sur Stratégie - Apprenez les concepts clés et les pratiques essentielles,25,3.48,2529,2025-09-09 21:38:55
+46,Dessin Digital,Design,Avancé,Cours complet sur Dessin Digital - Apprenez les concepts clés et les pratiques essentielles,21,4.17,9827,2025-06-04 21:38:55
+47,Photographie,Design,Avancé,Cours complet sur Photographie - Apprenez les concepts clés et les pratiques essentielles,158,3.13,9541,2025-02-22 21:38:55
+48,Figma,Design,Avancé,Cours complet sur Figma - Apprenez les concepts clés et les pratiques essentielles,181,3.23,2094,2025-07-28 21:38:55
+49,Adobe XD,Design,Avancé,Cours complet sur Adobe XD - Apprenez les concepts clés et les pratiques essentielles,198,3.07,9300,2025-07-13 21:38:55
+50,Web Design,Design,Avancé,Cours complet sur Web Design - Apprenez les concepts clés et les pratiques essentielles,74,3.05,392,2025-03-19 21:38:55
+51,UI/UX,Design,Avancé,Cours complet sur UI/UX - Apprenez les concepts clés et les pratiques essentielles,191,3.87,576,2025-02-18 21:38:55
+52,Illustration,Design,Avancé,Cours complet sur Illustration - Apprenez les concepts clés et les pratiques essentielles,156,4.79,6798,2025-06-27 21:38:55
+53,3D Design,Design,Avancé,Cours complet sur 3D Design - Apprenez les concepts clés et les pratiques essentielles,30,4.26,3790,2025-08-19 21:38:55
+54,Meditation,Personal,Avancé,Cours complet sur Meditation - Apprenez les concepts clés et les pratiques essentielles,141,4.35,821,2025-11-30 21:38:55
+55,Productivité,Personal,Avancé,Cours complet sur Productivité - Apprenez les concepts clés et les pratiques essentielles,182,4.94,243,2025-09-05 21:38:55
+56,Confiance en Soi,Personal,Avancé,Cours complet sur Confiance en Soi - Apprenez les concepts clés et les pratiques essentielles,100,4.49,9352,2025-05-28 21:38:55
+57,Communication,Personal,Avancé,Cours complet sur Communication - Apprenez les concepts clés et les pratiques essentielles,162,3.01,6766,2025-05-22 21:38:55
+58,Gestion du Stress,Personal,Avancé,Cours complet sur Gestion du Stress - Apprenez les concepts clés et les pratiques essentielles,15,3.09,7865,2025-02-17 21:38:55
+59,Bien-être,Personal,Avancé,Cours complet sur Bien-être - Apprenez les concepts clés et les pratiques essentielles,194,3.66,2850,2025-02-24 21:38:55
+60,Nutrition,Personal,Avancé,Cours complet sur Nutrition - Apprenez les concepts clés et les pratiques essentielles,177,3.94,1505,2025-06-22 21:38:55
+61,Fitness,Personal,Avancé,Cours complet sur Fitness - Apprenez les concepts clés et les pratiques essentielles,93,3.41,6846,2025-08-09 21:38:55
+62,Développement Spirituel,Personal,Avancé,Cours complet sur Développement Spirituel - Apprenez les concepts clés et les pratiques essentielles,58,3.02,9455,2025-10-01 21:38:55
